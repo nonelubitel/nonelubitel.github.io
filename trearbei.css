@@ -2,6 +2,7 @@
   background-position: 50% 50%;
   background-repeat: repeat;
   background-image: url("images/603.GIF");
+  background-attachment: fixed;
   background-size: auto;
 }
 
