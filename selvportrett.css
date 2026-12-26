@@ -2,6 +2,7 @@
   background-position: 50% 50%;
   background-repeat: repeat;
   background-image: url("images/slt1.gif");
+  background-attachment: fixed;
   background-size: auto;
 }
 
