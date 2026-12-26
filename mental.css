@@ -1,6 +1,7 @@
  .u-section-1 {
   background-repeat: repeat;
   background-image: url("images/125.gif");
+  background-attachment: fixed;
   background-position: 0px 0px;
   background-size: auto;
 }
